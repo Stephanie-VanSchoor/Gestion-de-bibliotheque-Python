@@ -1,80 +1,123 @@
-# 📚 Gestion de bibliothèque en Python
+# 📚 Application de gestion de bibliothèque
 
-## Présentation du projet
+## Présentation
 
-Ce projet consiste à concevoir et développer une application de gestion de bibliothèque en Python.
+Application de bureau développée en Python avec PySide6 permettant de gérer une bibliothèque de livres.
 
-L'objectif est de créer un logiciel permettant de gérer une collection de livres, de suivre leur disponibilité et de gérer les emprunts et les retours.
+Ce projet a été réalisé dans le cadre de mon apprentissage du développement logiciel et de la programmation orientée objet (POO).
 
-Ce projet est également une mise en pratique des concepts de programmation orientée objet et des principes de conception logicielle.
+L'objectif est de construire une application structurée, évolutive et maintenable, en appliquant plusieurs principes de conception logicielle.
 
-## 🎯 Objectifs
+## Fonctionnalités
 
-- Créer et gérer des livres.
-- Constituer et organiser une bibliothèque.
-- Afficher la liste des livres.
+- Ajouter un livre.
+- Modifier les informations d'un livre.
+- Supprimer un livre.
 - Rechercher un livre.
-- Vérifier la disponibilité des livres.
-- Enregistrer les emprunts et les retours.
-- Améliorer progressivement la structure et l'architecture du logiciel.
+- Emprunter un livre.
+- Retourner un livre.
+- Consulter la disponibilité des livres.
+- Sauvegarder les données dans une base de données SQLite.
+- Conserver les données après fermeture de l'application.
 
-## 🛠️ Technologies utilisées
+## Technologies utilisées
 
-- **Langage :** Python
-- **Paradigme :** Programmation orientée objet (POO)
-- **IDE :** PyCharm
-- **Gestion de versions :** Git et GitHub
+- **Python** : langage de programmation.
+- **PySide6** : création de l'interface graphique.
+- **SQLite** : stockage des données.
+- **Git et GitHub** : gestion des versions du projet.
 
-## 🏗️ Fonctionnalités prévues
+## Architecture du projet
 
-- [x] Création de la classe `Livre`.
-- [x] Initialisation des attributs titre et auteur.
-- [x] Création d'instances de livres.
-- [x] Constitution d'une collection de livres.
-- [ ] Affichage de tous les livres.
-- [ ] Recherche d'un livre.
-- [ ] Gestion de la disponibilité.
-- [ ] Gestion des emprunts et des retours.
-- [ ] Sauvegarde des données.
-- [ ] Mise en place d'une interface utilisateur.
+L'application repose sur une architecture MVC (Model - View - Controller), complétée par le Repository Pattern et le pattern Observer.
 
-## 📂 Structure du projet
-
-text
-gestion-bibliotheque-python/
+```text
+PythonProject/
 │
 ├── main.py
-├── README.md
-└── .gitignore
+├── model.py
+├── view.py
+├── controller.py
+├── repository.py
+├── .gitignore
+└── README.md
+```
 
+### Organisation des responsabilités
 
-*La structure pourra évoluer au fur et à mesure du développement.*
+- **Model** : gère les données et les règles métier de la bibliothèque.
+- **View** : affiche l'interface graphique avec PySide6.
+- **Controller** : coordonne les interactions entre la vue et le modèle.
+- **Repository** : gère les échanges avec la base de données SQLite.
+- **Observer** : utilise les signaux et slots de PySide6 pour notifier les changements du modèle.
 
-## 🚀 Lancement du projet
+## Installation
 
-1. Cloner le dépôt :
+### 1. Cloner le projet
 
-bash
+```bash
 git clone URL_DU_DEPOT
+```
 
+### 2. Accéder au dossier
 
-2. Accéder au dossier :
+```bash
+cd application-bibliotheque-python
+```
 
-bash
-cd gestion-bibliotheque-python
+### 3. Créer un environnement virtuel
 
-3. Exécuter le programme :
+```bash
+python -m venv .venv
+```
 
-bash
+### 4. Activer l'environnement virtuel
+
+Sous Windows :
+
+```bash
+.venv\Scripts\activate
+```
+
+Sous Linux et macOS :
+
+```bash
+source .venv/bin/activate
+```
+
+### 5. Installer PySide6
+
+```bash
+pip install PySide6
+```
+
+### 6. Lancer l'application
+
+```bash
 python main.py
+```
 
+La base de données SQLite est créée automatiquement au lancement si elle n'existe pas.
 
-## 📈 Évolution du projet
+## Objectifs pédagogiques
 
-Le développement est réalisé progressivement, en appliquant les concepts de programmation orientée objet, les bonnes pratiques de développement et les principes de conception logicielle.
+Ce projet m'a permis de travailler sur :
 
-Le projet évoluera vers une application complète de gestion de bibliothèque.
+- La programmation orientée objet.
+- La séparation des responsabilités avec MVC.
+- La persistance des données avec SQLite.
+- Le Repository Pattern.
+- Le pattern Observer avec les signaux et slots de PySide6.
+- La structuration et la maintenance d'un projet Python.
 
-## 👩‍💻 Auteur
+## Évolutions envisagées
 
-Projet personnel d'apprentissage et de mise en pratique du développement logiciel avec Python.
+- Amélioration de l'interface graphique.
+- Ajout de fonctionnalités de recherche et de filtrage.
+- Gestion des utilisateurs et des emprunts.
+- Approfondissement des Design Patterns.
+
+## Auteur
+S Vanschoor
+
+Projet personnel réalisé dans le cadre de mon apprentissage du développement logiciel avec Python.
